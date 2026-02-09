@@ -1,0 +1,25 @@
+{
+  "name": "joke_generate-node",
+  "version": "1.0.0",
+  "main": "jokeGenerate.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a2s8en10/Joke_Generate-Node.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/a2s8en10/Joke_Generate-Node.js/issues"
+  },
+  "homepage": "https://github.com/a2s8en10/Joke_Generate-Node.js#readme",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "express": "^5.2.1"
+  }
+}
